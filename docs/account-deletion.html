@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DailyLoop — Account Deletion Request</title>
+<style>
+  :root {
+    --bg: #faf9fc; --card: #ffffff; --text: #1c1a24; --muted: #5f5a6e;
+    --accent: #6d4fd1; --border: #e6e2f0; --danger: #c0392b;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #14121c; --card: #1e1b29; --text: #f0eef6; --muted: #a49ebb;
+      --accent: #a68bff; --border: #322d45; --danger: #ff7a70;
+    }
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background: var(--bg); color: var(--text); line-height: 1.65;
+    padding: 40px 20px 80px;
+  }
+  main { max-width: 720px; margin: 0 auto; }
+  h1 { font-size: 1.9rem; letter-spacing: -0.02em; margin-bottom: 4px; }
+  .sub { color: var(--muted); margin-bottom: 32px; }
+  h2 { font-size: 1.2rem; margin: 32px 0 10px; letter-spacing: -0.01em; }
+  p, li { color: var(--text); }
+  ul, ol { padding-left: 22px; margin: 10px 0; }
+  li { margin: 6px 0; }
+  .card {
+    background: var(--card); border: 1px solid var(--border);
+    border-radius: 14px; padding: 20px 22px; margin: 14px 0;
+  }
+  .muted { color: var(--muted); font-size: 0.95rem; }
+  a { color: var(--accent); }
+  code {
+    background: var(--border); border-radius: 6px; padding: 1px 7px;
+    font-size: 0.9em;
+  }
+  .pill {
+    display: inline-block; background: var(--border); color: var(--muted);
+    border-radius: 999px; padding: 2px 12px; font-size: 0.85rem; margin-top: 8px;
+  }
+  footer { margin-top: 48px; color: var(--muted); font-size: 0.9rem; }
+</style>
+</head>
+<body>
+<main>
+  <h1>DailyLoop — Account Deletion Request</h1>
+  <p class="sub">App: <strong>DailyLoop</strong> · Package: <code>com.dailyloop.app</code> · Developer contact: <a href="mailto:dailyloop.support@gmail.com">dailyloop.support@gmail.com</a></p>
+
+  <div class="card">
+    <strong>The fastest way to delete your account is inside the app</strong> — it takes
+    less than a minute and removes your account and cloud data immediately.
+  </div>
+
+  <h2>Delete your account in the app</h2>
+  <ol>
+    <li>Open <strong>DailyLoop</strong>.</li>
+    <li>Go to the <strong>Profile</strong> tab.</li>
+    <li>Scroll to the <strong>Account</strong> section and tap <strong>Delete account</strong>.</li>
+    <li>Enter your password, type <code>DELETE</code> to confirm, and tap
+      <strong>Permanently delete account</strong>.</li>
+  </ol>
+  <p class="muted">Deletion happens immediately. You are signed out and your account no longer exists.</p>
+
+  <h2>Or request deletion by email</h2>
+  <p>If you can no longer access the app, email
+    <a href="mailto:dailyloop.support@gmail.com?subject=DailyLoop%20account%20deletion%20request">dailyloop.support@gmail.com</a>
+    <strong>from the email address your DailyLoop account is registered with</strong>, with the
+    subject “DailyLoop account deletion request”. We verify the request against the
+    registered address and complete deletion <strong>within 7 days</strong>, then confirm by reply.</p>
+
+  <h2>What gets deleted</h2>
+  <div class="card">
+    <ul>
+      <li>Your account (login email and password credential)</li>
+      <li>Your profile — name, username, friend code and avatar</li>
+      <li>Your friends list, friend requests and reminders/nudges</li>
+      <li>All progress and routines you shared with friends</li>
+      <li>Completion-alert subscriptions</li>
+      <li>Push notification tokens</li>
+    </ul>
+    <span class="pill">Deleted permanently — this cannot be undone</span>
+  </div>
+
+  <h2>What stays on your device</h2>
+  <p>Your routines, completion history, water logs, sleep view and app settings are stored
+    <strong>only on your device</strong> — they were never uploaded, so account deletion does not
+    touch them. To erase them too, use <strong>Profile → Data → Reset all data</strong> in the app,
+    or simply uninstall it.</p>
+
+  <h2>Good to know</h2>
+  <ul>
+    <li><strong>Uninstalling the app does not delete your account.</strong> Use the in-app
+      option or the email route above.</li>
+    <li>We keep no copies of deleted accounts ourselves. Our hosting provider (Google
+      Firebase) may retain residual copies in its internal backup systems for a limited
+      period (per <a href="https://firebase.google.com/support/privacy" rel="noopener">Firebase's
+      privacy documentation</a>, up to about 180 days) before they are purged
+      automatically.</li>
+  </ul>
+
+  <footer>
+    See also: <a href="./privacy-policy.html">DailyLoop Privacy Policy</a>
+  </footer>
+</main>
+</body>
+</html>

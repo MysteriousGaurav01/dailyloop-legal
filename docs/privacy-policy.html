@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DailyLoop — Privacy Policy</title>
+<style>
+  :root {
+    --bg: #faf9fc; --card: #ffffff; --text: #1c1a24; --muted: #5f5a6e;
+    --accent: #6d4fd1; --border: #e6e2f0;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #14121c; --card: #1e1b29; --text: #f0eef6; --muted: #a49ebb;
+      --accent: #a68bff; --border: #322d45;
+    }
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background: var(--bg); color: var(--text); line-height: 1.65;
+    padding: 40px 20px 80px;
+  }
+  main { max-width: 720px; margin: 0 auto; }
+  h1 { font-size: 1.9rem; letter-spacing: -0.02em; margin-bottom: 4px; }
+  .sub { color: var(--muted); margin-bottom: 32px; }
+  h2 { font-size: 1.2rem; margin: 32px 0 10px; letter-spacing: -0.01em; }
+  ul { padding-left: 22px; margin: 10px 0; }
+  li { margin: 6px 0; }
+  .card {
+    background: var(--card); border: 1px solid var(--border);
+    border-radius: 14px; padding: 20px 22px; margin: 14px 0;
+  }
+  .muted { color: var(--muted); font-size: 0.95rem; }
+  a { color: var(--accent); }
+  table { width: 100%; border-collapse: collapse; margin: 12px 0; }
+  th, td { text-align: left; padding: 8px 10px; border-bottom: 1px solid var(--border); vertical-align: top; }
+  th { color: var(--muted); font-weight: 600; font-size: 0.9rem; }
+  footer { margin-top: 48px; color: var(--muted); font-size: 0.9rem; }
+</style>
+</head>
+<body>
+<main>
+  <h1>DailyLoop — Privacy Policy</h1>
+  <p class="sub">Effective date: July 16, 2026 · App: <strong>DailyLoop</strong> · Contact: <a href="mailto:dailyloop.support@gmail.com">dailyloop.support@gmail.com</a></p>
+
+  <div class="card">
+    <strong>The short version:</strong> DailyLoop works fully offline. Your routines, history,
+    water and sleep data stay on your device. Only if you choose to create an account and use
+    the Friends feature do we store a small profile and the progress you explicitly share.
+    We show no ads and never sell data.
+  </div>
+
+  <h2>Data stored only on your device</h2>
+  <ul>
+    <li>Routines, schedules, completion history and streaks</li>
+    <li>Water intake logs</li>
+    <li>Sleep data (see “Health data” below)</li>
+    <li>App settings, profile name, avatar photo/emoji</li>
+  </ul>
+  <p class="muted">None of this is uploaded anywhere. It is removed when you delete the app’s
+    data or uninstall it.</p>
+
+  <h2>Data we collect if you create an account (Friends feature)</h2>
+  <p>Creating an account is optional and only needed for the Friends feature. Accounts are
+    provided by Google Firebase Authentication; associated data is stored in Google Cloud
+    Firestore.</p>
+  <table>
+    <tr><th>Data</th><th>Why</th></tr>
+    <tr><td>Email address &amp; password credential</td><td>Sign-in and account management</td></tr>
+    <tr><td>Display name, username, friend code, avatar emoji</td><td>So friends can find and recognise you</td></tr>
+    <tr><td>User ID (uid)</td><td>Technical identifier linking your account data</td></tr>
+    <tr><td>Friend connections and friend requests</td><td>Operating your friends list</td></tr>
+    <tr><td>Shared progress &amp; shared routines</td><td>Your daily completion percentage and completed count are visible to accepted friends by default; skipped counts, streaks and individual routines are shared only if you turn them on</td></tr>
+    <tr><td>Account activity timestamps</td><td>When the account was created and last signed in — used for basic account management</td></tr>
+    <tr><td>Push notification token</td><td>Stored for future friend notifications; background friend push is currently disabled</td></tr>
+  </table>
+  <p class="muted">Progress is only ever visible to friends you have accepted — never publicly.
+    Every sharing item, including the defaults, can be switched off at any time — progress
+    items in Friends → Privacy, and individual routines in each routine's editor. Once an
+    item is off, no new data for it is uploaded.</p>
+
+  <h2>Health data</h2>
+  <p>On iOS, DailyLoop can (with your permission) read sleep data from Apple Health to show it
+    inside the app. This data is <strong>read-only, stays on your device, and is never uploaded,
+    stored on our servers, or shared with anyone</strong> — including friends. DailyLoop does not
+    read health data on Android.</p>
+
+  <h2>What we don’t do</h2>
+  <ul>
+    <li>No advertising and no ad networks</li>
+    <li>No sale of personal data — ever</li>
+    <li>No sharing of personal data with third parties for their own purposes</li>
+    <li>No tracking across other companies’ apps or websites</li>
+  </ul>
+
+  <h2>Where data is processed</h2>
+  <p>Account data is processed by Google Firebase (Authentication and Cloud Firestore) acting
+    as our service provider, and is encrypted in transit (TLS). See
+    <a href="https://firebase.google.com/support/privacy" rel="noopener">Firebase’s privacy documentation</a>.</p>
+
+  <h2>Data retention &amp; deleting your account</h2>
+  <p>Account data is kept only while your account exists. You can delete your account and all
+    cloud data at any time, directly in the app:
+    <strong>Profile → Account → Delete account</strong>. Deletion is immediate and permanent.</p>
+  <p>Full instructions, including an email fallback if you can’t access the app, are on the
+    <a href="./account-deletion.html">DailyLoop account deletion page</a>.</p>
+
+  <h2>Children</h2>
+  <p>DailyLoop is not directed at children under 13, and we do not knowingly collect personal
+    data from them. If you believe a child has created an account, contact us and we will
+    delete it.</p>
+
+  <h2>Changes to this policy</h2>
+  <p>If we change this policy, we will update this page and its effective date. Material
+    changes will be highlighted in the app.</p>
+
+  <h2>Contact</h2>
+  <p>Questions or requests: <a href="mailto:dailyloop.support@gmail.com">dailyloop.support@gmail.com</a></p>
+
+  <footer>
+    See also: <a href="./account-deletion.html">Account deletion</a>
+  </footer>
+</main>
+</body>
+</html>
